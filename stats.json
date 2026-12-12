@@ -1,9 +1,15 @@
 {
-  "totalDonatedKg": 41,
-  "totalDonationCount": 2,
-  "lastDonationDate": "2026-11-15",
+  "totalDonatedKg": 71,
+  "totalDonationCount": 3,
+  "lastDonationDate": "2026-12-12",
   "message": "보호소에 전달한 사료를 기록으로 공개해요",
   "donations": [
+    {
+      "date": "2026-12-12",
+      "item": "사료 30kg",
+      "shelter": "김세인 배우님(봄을찾기)",
+      "note": "기부 3차"
+    },
     {
       "date": "2026-11-15",
       "item": "사료 11kg",
